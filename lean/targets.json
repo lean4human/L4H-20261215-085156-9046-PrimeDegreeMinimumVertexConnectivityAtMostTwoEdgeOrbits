@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "5b68d7ea42ae0e0bcbec66103568ad9436c3cfdbf90812fe74b55e912f57bb4d",
       "source": {
-        "revision": "d8fbbb1a1b715124ce1f89d7a8bec504f198d790",
+        "revision": "6165ad5be45096518a21c1b152d1368512234447",
         "path": "README.md",
-        "sha256": "fa367b039b25b88d12bae72a91a9878b8f9a9a3951dfd65ca5c58f749f755166",
+        "sha256": "66d08963a3390aaa82606f4424f0c86dbed8493c039b410aaba192a1b03b35c1",
         "authors": [
           "Nino Bašić",
           "Primož Potočnik"
