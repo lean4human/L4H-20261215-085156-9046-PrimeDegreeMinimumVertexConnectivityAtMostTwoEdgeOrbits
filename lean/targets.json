@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-085156-9046-PrimeDegreeMinimumVertexConnectivityAtMostTwoEdgeOrbits",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5b68d7ea42ae0e0bcbec66103568ad9436c3cfdbf90812fe74b55e912f57bb4d",
+      "source": {
+        "revision": "d8fbbb1a1b715124ce1f89d7a8bec504f198d790",
+        "path": "README.md",
+        "sha256": "fa367b039b25b88d12bae72a91a9878b8f9a9a3951dfd65ca5c58f749f755166",
+        "authors": [
+          "Nino Bašić",
+          "Primož Potočnik"
+        ],
+        "locator": "Section 6, printed page 15, paragraph 1, the question on the smallest vertex connectivity for the specified primes.",
+        "prior_credit": "Bašić and Potočnik posed the question and supplied the atom structure in Section 4.2, the lower bound in Corollary 6, and the witness construction in Proposition 17. The supplied independently reviewed derivation proves that adjacent atoms are completely joined at prime degree when connectivity is below the valency, yielding the exact criterion. The fixed Trureturing development for issue 44475 settles the degree-thirteen instance."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each prime $d\\ge 13$ with $d\\equiv 1\\pmod{6}$, what is the minimum vertex connectivity $f(d)$ among all finite connected simple $d$-regular graphs $G$ whose full automorphism group $\\operatorname{Aut}(G)$ has at most two orbits on unordered edges?\n\nProve that for each integer $0\\le k<d$, such a graph $G$ with $\\kappa(G)=k$ exists if and only if there are integers $a,m\\ge 2$ with $k=ma$ and a connected simple graph $H$ on $a$ vertices that is $s$-regular for $s=d-k$ with $1\\le s<a$, such that $\\operatorname{Aut}(H)$ acts transitively on the vertices and transitively on the unordered edges.\n\nShow that each $k$ passing this test is realized by such a graph on exactly $2k$ vertices, and that $f(d)$ is the least $k$ passing the test and is attained on $2f(d)$ vertices.",
+          "title": "Minimum Vertex Connectivity at Prime Degree with at Most Two Edge Orbits",
+          "value": "Determines the minimum at every specified prime by a finite search on smaller graphs and bounds the order needed to attain each feasible connectivity below the degree."
+        },
+        "zh": {
+          "statement": "对每个满足 $d\\ge 13$ 且 $d\\equiv 1\\pmod{6}$ 的素数 $d$，在所有有限连通简单 $d$ 正则图 $G$ 中，若要求全自同构群 $\\operatorname{Aut}(G)$ 在无序边集上至多有两个轨道，最小点连通度 $f(d)$ 是多少？\n\n证明对每个整数 $0\\le k<d$，存在满足 $\\kappa(G)=k$ 的这类图 $G$，当且仅当存在整数 $a,m\\ge 2$ 使得 $k=ma$，并且存在一个有 $a$ 个顶点的连通简单 $s$ 正则图 $H$，其中 $s=d-k$ 且 $1\\le s<a$，其全自同构群 $\\operatorname{Aut}(H)$ 在顶点集和无序边集上分别传递。\n\n证明每个通过此判据的 $k$ 都能由恰有 $2k$ 个顶点的这类图实现，且 $f(d)$ 是通过判据的最小 $k$，在 $2f(d)$ 个顶点上达到。",
+          "title": "至多两个边轨道的素数度图的最小点连通度",
+          "value": "将每个指定素数度的最小点连通度化为较小图上的有限检验，并给出达到每个低于度数的可行连通度所需的图阶界。"
+        }
+      }
+    }
+  }
 }
