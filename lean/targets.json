@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5b68d7ea42ae0e0bcbec66103568ad9436c3cfdbf90812fe74b55e912f57bb4d",
-      "source": {
-        "revision": "6165ad5be45096518a21c1b152d1368512234447",
-        "path": "README.md",
-        "sha256": "66d08963a3390aaa82606f4424f0c86dbed8493c039b410aaba192a1b03b35c1",
-        "authors": [
-          "Nino Bašić",
-          "Primož Potočnik"
-        ],
-        "locator": "Section 6, printed page 15, paragraph 1, the question on the smallest vertex connectivity for the specified primes.",
-        "prior_credit": "Bašić and Potočnik posed the question and supplied the atom structure in Section 4.2, the lower bound in Corollary 6, and the witness construction in Proposition 17. The supplied independently reviewed derivation proves that adjacent atoms are completely joined at prime degree when connectivity is below the valency, yielding the exact criterion. The fixed Trureturing development for issue 44475 settles the degree-thirteen instance."
-      },
       "reading": {
         "en": {
           "statement": "For each prime $d\\ge 13$ with $d\\equiv 1\\pmod{6}$, what is the minimum vertex connectivity $f(d)$ among all finite connected simple $d$-regular graphs $G$ whose full automorphism group $\\operatorname{Aut}(G)$ has at most two orbits on unordered edges?\n\nProve that for each integer $0\\le k<d$, such a graph $G$ with $\\kappa(G)=k$ exists if and only if there are integers $a,m\\ge 2$ with $k=ma$ and a connected simple graph $H$ on $a$ vertices that is $s$-regular for $s=d-k$ with $1\\le s<a$, such that $\\operatorname{Aut}(H)$ acts transitively on the vertices and transitively on the unordered edges.\n\nShow that each $k$ passing this test is realized by such a graph on exactly $2k$ vertices, and that $f(d)$ is the least $k$ passing the test and is attained on $2f(d)$ vertices.",
@@ -36,7 +23,44 @@
           "title": "至多两个边轨道的素数度图的最小点连通度",
           "value": "将每个指定素数度的最小点连通度化为较小图上的有限检验，并给出达到每个低于度数的可行连通度所需的图阶界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The complete graph convention agrees with deletion leaving at most one vertex. A witness exists at degree minus one.",
+        "correspondence": {
+          "conclusion": "The target gives an attained global minimum and an exact bounded test for finding it.",
+          "correspondence": "The two orbit representatives may coincide, covering the case of one unordered edge orbit. The existential graph order ranges over all finite orders.",
+          "definitions": "arXiv:2612.18646v1 §1 defines connectivity and the complete graph convention. The frozen target uses finite labelled graph representatives and the full graph automorphism group.",
+          "hypotheses": "The first paragraph of §6 fixes prime d at least thirteen with d congruent to one modulo six and at most two edge orbits.",
+          "reviewer": "site-review-tPErOCptd_zzsJOYBatTeGe6PEzKhEHEMFLKDT1ri2o",
+          "scope": "Frozen English and Chinese fields agree on the degree domain, factor criterion, minimum, attainment and source attribution.",
+          "source_statement": "For such primes d, we do not know the smallest vertex-connectivity of a connected d-valent\ngraph with at most two edge orbits."
+        },
+        "dependencies": "Fixed arXiv:2612.18646v1 §1, Corollary 6, §4.2 and Proposition 17. The upstream degree thirteen instance is cited as partial progress.",
+        "domains": "All indicated prime degrees and all finite graph orders.",
+        "evidence": {
+          "audit_sha256": "f0c013c870159ddc2bff950a1ba12890a1b25468fc02c7ca3ddabe7eba779dbb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c993c5ec361f58310baa3b881c5c5f52d032dd1bba256daf7b02a656b6ed95e3"
+        },
+        "nonvacuity": "Take a=2, H=K₂ and m=(d-1)/2 in the lexicographic product of Proposition 17.",
+        "preparer": "site-publication-6165ad5be45096518a21c1b152d1368512234447",
+        "reviewer": "site-review-tPErOCptd_zzsJOYBatTeGe6PEzKhEHEMFLKDT1ri2o",
+        "source_sha256": "66d08963a3390aaa82606f4424f0c86dbed8493c039b410aaba192a1b03b35c1",
+        "target_digest": "5b68d7ea42ae0e0bcbec66103568ad9436c3cfdbf90812fe74b55e912f57bb4d"
+      },
+      "source": {
+        "authors": [
+          "Nino Bašić",
+          "Primož Potočnik"
+        ],
+        "locator": "Section 6, printed page 15, paragraph 1, the question on the smallest vertex connectivity for the specified primes.",
+        "path": "README.md",
+        "prior_credit": "Bašić and Potočnik posed the question and supplied the atom structure in Section 4.2, the lower bound in Corollary 6, and the witness construction in Proposition 17. The supplied independently reviewed derivation proves that adjacent atoms are completely joined at prime degree when connectivity is below the valency, yielding the exact criterion. The fixed Trureturing development for issue 44475 settles the degree-thirteen instance.",
+        "revision": "6165ad5be45096518a21c1b152d1368512234447",
+        "sha256": "66d08963a3390aaa82606f4424f0c86dbed8493c039b410aaba192a1b03b35c1"
+      },
+      "state": "ready",
+      "target_digest": "5b68d7ea42ae0e0bcbec66103568ad9436c3cfdbf90812fe74b55e912f57bb4d"
     }
   }
 }
